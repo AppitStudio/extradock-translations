@@ -1,0 +1,21 @@
+{
+  "Hide ${applicationName} dock": {
+    "phrase.1": "${applicationName}-dokk elrejtése",
+    "phrase.2": "Dokk elrejtése: ${applicationName}",
+    "phrase.3": "${applicationName}-dokk eltüntetése"
+  },
+  "List ${applicationName} docks": {
+    "phrase.1": "${applicationName}-dokkok listázása",
+    "phrase.2": "${applicationName}-dokkjaim megjelenítése",
+    "phrase.3": "Dokkjaim listája: ${applicationName}"
+  },
+  "Show ${applicationName} dock": {
+    "phrase.1": "${applicationName}-dokk megjelenítése",
+    "phrase.2": "Dokk megjelenítése: ${applicationName}",
+    "phrase.3": "${applicationName}-dokk láthatóvá tétele"
+  },
+  "Toggle ${applicationName} dock": {
+    "phrase.1": "${applicationName}-dokk átkapcsolása",
+    "phrase.2": "${applicationName}-dokk láthatóságának váltása"
+  }
+}

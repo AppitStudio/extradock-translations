@@ -1,0 +1,14 @@
+{
+  "ExtraDock Backup": "ExtraDock备份",
+  "NSAccessibilityUsageDescription": "ExtraDock使用辅助功能权限来实现窗口管理、通知标记计数和预留程序坞空间等高级功能。这些功能均为可选功能，可在“设置”中启用。",
+  "NSAppleEventsUsageDescription": "仅当你启用控制访达、快捷指令、音乐、Spotify、日历、备忘录、邮件或其他受支持媒体App的功能时，ExtraDock才会使用Apple事件。",
+  "NSBluetoothAlwaysUsageDescription": "ExtraDock使用蓝牙访问权限，为已连接的键盘、鼠标、耳机和其他配件显示更准确的电池电量。",
+  "NSCalendarsFullAccessUsageDescription": "在日历小组件中显示你所选日历中的日程。",
+  "NSContactsUsageDescription": "在常用联系人小组件中显示你选择的联系人，并提供通话和信息操作。",
+  "NSHumanReadableCopyright": "© 2026 Appit Studio。保留所有权利。",
+  "NSLocationUsageDescription": "当你在天气小组件中启用位置时，显示你当前位置的天气。",
+  "NSLocationWhenInUseUsageDescription": "当你在天气小组件中启用位置时，显示你当前位置的天气。",
+  "NSMicrophoneUsageDescription": "当你启用输入电平显示或录音时，ExtraDock会使用麦克风访问权限。",
+  "NSPhotoLibraryUsageDescription": "当你选择显示最近的照片时，ExtraDock会使用照片访问权限。",
+  "NSRemindersFullAccessUsageDescription": "在提醒事项小组件中显示你所选列表中未完成的提醒事项。"
+}

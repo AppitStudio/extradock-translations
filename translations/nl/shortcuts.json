@@ -1,0 +1,21 @@
+{
+  "Hide ${applicationName} dock": {
+    "phrase.1": "Verberg ${applicationName}-dock",
+    "phrase.2": "Verberg dock in ${applicationName}",
+    "phrase.3": "Maak ${applicationName}-dock onzichtbaar"
+  },
+  "List ${applicationName} docks": {
+    "phrase.1": "Toon ${applicationName}-docks",
+    "phrase.2": "Toon mijn ${applicationName}-docks",
+    "phrase.3": "Welke docks heb ik in ${applicationName}?"
+  },
+  "Show ${applicationName} dock": {
+    "phrase.1": "Toon ${applicationName}-dock",
+    "phrase.2": "Toon dock in ${applicationName}",
+    "phrase.3": "Maak ${applicationName}-dock zichtbaar"
+  },
+  "Toggle ${applicationName} dock": {
+    "phrase.1": "Toon of verberg ${applicationName}-dock",
+    "phrase.2": "Wissel zichtbaarheid van ${applicationName}-dock"
+  }
+}

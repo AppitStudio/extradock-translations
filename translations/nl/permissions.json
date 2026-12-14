@@ -1,0 +1,14 @@
+{
+  "ExtraDock Backup": "ExtraDock-reservekopie",
+  "NSAccessibilityUsageDescription": "ExtraDock gebruikt de bevoegdheid voor Toegankelijkheid voor geavanceerde functies zoals vensterbeheer, aantallen in meldingsbadges en het reserveren van dockruimte. Deze functies zijn optioneel en kunnen worden ingeschakeld in Instellingen.",
+  "NSAppleEventsUsageDescription": "ExtraDock gebruikt Apple Events alleen wanneer je functies inschakelt die Finder, Opdrachten, Muziek, Spotify, Agenda, Notities, Mail of een andere ondersteunde media-app aansturen.",
+  "NSBluetoothAlwaysUsageDescription": "ExtraDock gebruikt toegang tot Bluetooth om nauwkeurigere batterijniveaus te tonen voor verbonden toetsenborden, muizen, koptelefoons en andere accessoires.",
+  "NSCalendarsFullAccessUsageDescription": "Toon activiteiten uit de agenda's die je selecteert in Agenda-widgets.",
+  "NSContactsUsageDescription": "Toon de contacten die je kiest in Snelle contacten-widgets en bied hun bel- en berichtopties aan.",
+  "NSHumanReadableCopyright": "© 2026 Appit Studio. Alle rechten voorbehouden.",
+  "NSLocationUsageDescription": "Toon het weer voor je huidige locatie wanneer je locatie inschakelt in een Weer-widget.",
+  "NSLocationWhenInUseUsageDescription": "Toon het weer voor je huidige locatie wanneer je locatie inschakelt in een Weer-widget.",
+  "NSMicrophoneUsageDescription": "ExtraDock gebruikt toegang tot de microfoon wanneer je de weergave van het invoerniveau of opnemen inschakelt.",
+  "NSPhotoLibraryUsageDescription": "ExtraDock gebruikt toegang tot Foto's wanneer je ervoor kiest je recentste foto te tonen.",
+  "NSRemindersFullAccessUsageDescription": "Toon onvoltooide herinneringen uit de lijsten die je selecteert in Herinneringen-widgets."
+}

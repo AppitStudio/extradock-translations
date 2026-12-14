@@ -1,0 +1,14 @@
+{
+  "ExtraDock Backup": "ExtraDock Backup",
+  "NSAccessibilityUsageDescription": "ExtraDock uses Accessibility permission for advanced features like window management, notification badge counts, and dock space reservation. These features are optional and can be enabled in Settings.",
+  "NSAppleEventsUsageDescription": "ExtraDock uses Apple Events only when you enable features that control Finder, Shortcuts, Music, Spotify, Calendar, Notes, Mail, or another supported media app.",
+  "NSBluetoothAlwaysUsageDescription": "ExtraDock uses Bluetooth access to show more accurate battery levels for connected keyboards, mice, headphones, and other accessories.",
+  "NSCalendarsFullAccessUsageDescription": "Show events from the calendars you select in Calendar widgets.",
+  "NSContactsUsageDescription": "Show the contacts you choose in Quick Contacts widgets and offer their call and message actions.",
+  "NSHumanReadableCopyright": "© 2026 Appit Studio. All rights reserved.",
+  "NSLocationUsageDescription": "Show weather for your current location when you enable location in a Weather widget.",
+  "NSLocationWhenInUseUsageDescription": "Show weather for your current location when you enable location in a Weather widget.",
+  "NSMicrophoneUsageDescription": "ExtraDock uses microphone access when you enable input level display or recording.",
+  "NSPhotoLibraryUsageDescription": "ExtraDock uses Photos access when you choose to show your recent photo.",
+  "NSRemindersFullAccessUsageDescription": "Show incomplete reminders from the lists you select in Reminders widgets."
+}

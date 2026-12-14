@@ -1,0 +1,14 @@
+{
+  "ExtraDock Backup": "Copia de seguridad de ExtraDock",
+  "NSAccessibilityUsageDescription": "ExtraDock usa el permiso de Accesibilidad para funciones avanzadas como la gestión de ventanas, los globos de notificaciones y la reserva de espacio para los docks. Estas funciones son opcionales y se pueden activar en Ajustes.",
+  "NSAppleEventsUsageDescription": "ExtraDock usa Apple Events solo cuando activas funciones que controlan Finder, Atajos, Música, Spotify, Calendario, Notas, Mail u otra app multimedia compatible.",
+  "NSBluetoothAlwaysUsageDescription": "ExtraDock usa el acceso a Bluetooth para mostrar niveles de batería más precisos de teclados, ratones, auriculares y otros accesorios conectados.",
+  "NSCalendarsFullAccessUsageDescription": "Mostrar eventos de los calendarios que selecciones en los widgets de Calendario.",
+  "NSContactsUsageDescription": "Mostrar los contactos que elijas en los widgets de Contactos rápidos y ofrecer acciones para llamarlos y enviarles mensajes.",
+  "NSHumanReadableCopyright": "© 2026 Appit Studio. Todos los derechos reservados.",
+  "NSLocationUsageDescription": "Mostrar el tiempo de tu ubicación actual cuando activas la ubicación en un widget de Tiempo.",
+  "NSLocationWhenInUseUsageDescription": "Mostrar el tiempo de tu ubicación actual cuando activas la ubicación en un widget de Tiempo.",
+  "NSMicrophoneUsageDescription": "ExtraDock usa el acceso al micrófono cuando activas la visualización del nivel de entrada o la grabación.",
+  "NSPhotoLibraryUsageDescription": "ExtraDock usa el acceso a Fotos cuando eliges mostrar tu foto más reciente.",
+  "NSRemindersFullAccessUsageDescription": "Mostrar los recordatorios pendientes de las listas que selecciones en los widgets de Recordatorios."
+}

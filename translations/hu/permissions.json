@@ -1,0 +1,14 @@
+{
+  "ExtraDock Backup": "ExtraDock biztonsági mentés",
+  "NSAccessibilityUsageDescription": "Az ExtraDock a Kisegítő lehetőségek engedélyt olyan speciális funkciókhoz használja, mint az ablakkezelés, az értesítési jelvények számai és a dokk számára fenntartott hely. Ezek a funkciók nem kötelezők, és a Beállításokban kapcsolhatók be.",
+  "NSAppleEventsUsageDescription": "Az ExtraDock kizárólag akkor használ Apple Events-eseményeket, ha olyan funkciókat kapcsolsz be, amelyek a Finder, Parancsok, Zene, Spotify, Naptár, Jegyzetek, Mail vagy más támogatott médiaalkalmazás vezérlését igénylik.",
+  "NSBluetoothAlwaysUsageDescription": "Az ExtraDock a Bluetooth-hozzáférést arra használja, hogy pontosabb akkumulátorszinteket mutasson a csatlakoztatott billentyűzetekhez, egerekhez, fejhallgatókhoz és más kiegészítőkhöz.",
+  "NSCalendarsFullAccessUsageDescription": "A kiválasztott naptárak eseményeinek megjelenítése a Naptár widgetekben.",
+  "NSContactsUsageDescription": "A kiválasztott kontaktok megjelenítése a Gyorskontaktok widgetekben, valamint a hívási és üzenetküldési műveleteik felkínálása.",
+  "NSHumanReadableCopyright": "© 2026 Appit Studio. Minden jog fenntartva.",
+  "NSLocationUsageDescription": "Az aktuális tartózkodási helyed időjárásának megjelenítése, ha egy Időjárás widgetben bekapcsolod a helymeghatározást.",
+  "NSLocationWhenInUseUsageDescription": "Az aktuális tartózkodási helyed időjárásának megjelenítése, ha egy Időjárás widgetben bekapcsolod a helymeghatározást.",
+  "NSMicrophoneUsageDescription": "Az ExtraDock akkor használja a mikrofon-hozzáférést, ha bekapcsolod a bemeneti szint megjelenítését vagy a felvételt.",
+  "NSPhotoLibraryUsageDescription": "Az ExtraDock akkor használja a Fotók-hozzáférést, ha a legutóbbi fotód megjelenítését választod.",
+  "NSRemindersFullAccessUsageDescription": "A kiválasztott listák befejezetlen emlékeztetőinek megjelenítése az Emlékeztetők widgetekben."
+}

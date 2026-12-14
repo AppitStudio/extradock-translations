@@ -1,0 +1,14 @@
+{
+  "ExtraDock Backup": "ExtraDockバックアップ",
+  "NSAccessibilityUsageDescription": "ExtraDockは、ウインドウ管理、通知バッジの件数表示、Dock領域の確保などの高度な機能にアクセシビリティの権限を使用します。これらの機能はオプションで、設定で有効にできます。",
+  "NSAppleEventsUsageDescription": "ExtraDockがAppleイベントを使用するのは、Finder、ショートカット、ミュージック、Spotify、カレンダー、メモ、メール、または対応するその他のメディアアプリを操作する機能を有効にした場合のみです。",
+  "NSBluetoothAlwaysUsageDescription": "ExtraDockは、接続中のキーボード、マウス、ヘッドフォン、その他のアクセサリのバッテリー残量をより正確に表示するためにBluetoothへのアクセスを使用します。",
+  "NSCalendarsFullAccessUsageDescription": "「カレンダー」ウィジェットで選択したカレンダーのイベントを表示します。",
+  "NSContactsUsageDescription": "「クイック連絡先」ウィジェットで選択した連絡先を表示し、通話やメッセージの操作を行えるようにします。",
+  "NSHumanReadableCopyright": "© 2026 Appit Studio. All rights reserved.",
+  "NSLocationUsageDescription": "「天気」ウィジェットで位置情報を有効にした場合に、現在地の天気を表示します。",
+  "NSLocationWhenInUseUsageDescription": "「天気」ウィジェットで位置情報を有効にした場合に、現在地の天気を表示します。",
+  "NSMicrophoneUsageDescription": "ExtraDockは、入力レベルの表示や録音を有効にした場合にマイクへのアクセスを使用します。",
+  "NSPhotoLibraryUsageDescription": "ExtraDockは、最近の写真を表示するよう選択した場合に写真へのアクセスを使用します。",
+  "NSRemindersFullAccessUsageDescription": "「リマインダー」ウィジェットで選択したリストの未完了のリマインダーを表示します。"
+}

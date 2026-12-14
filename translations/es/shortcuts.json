@@ -1,0 +1,21 @@
+{
+  "Hide ${applicationName} dock": {
+    "phrase.1": "Ocultar un dock de ${applicationName}",
+    "phrase.2": "Ocultar dock en ${applicationName}",
+    "phrase.3": "Ocultar el dock de ${applicationName}"
+  },
+  "List ${applicationName} docks": {
+    "phrase.1": "Listar los docks de ${applicationName}",
+    "phrase.2": "Ver mis docks de ${applicationName}",
+    "phrase.3": "¿Qué docks tengo en ${applicationName}?"
+  },
+  "Show ${applicationName} dock": {
+    "phrase.1": "Mostrar un dock de ${applicationName}",
+    "phrase.2": "Mostrar dock en ${applicationName}",
+    "phrase.3": "Hacer visible un dock de ${applicationName}"
+  },
+  "Toggle ${applicationName} dock": {
+    "phrase.1": "Alternar un dock de ${applicationName}",
+    "phrase.2": "Cambiar la visibilidad de un dock de ${applicationName}"
+  }
+}

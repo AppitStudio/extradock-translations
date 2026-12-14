@@ -1,0 +1,21 @@
+{
+  "Hide ${applicationName} dock": {
+    "phrase.1": "隐藏${applicationName}程序坞",
+    "phrase.2": "在${applicationName}中隐藏程序坞",
+    "phrase.3": "让${applicationName}程序坞隐藏"
+  },
+  "List ${applicationName} docks": {
+    "phrase.1": "列出${applicationName}程序坞",
+    "phrase.2": "显示我的${applicationName}程序坞",
+    "phrase.3": "我在${applicationName}中有哪些程序坞？"
+  },
+  "Show ${applicationName} dock": {
+    "phrase.1": "显示${applicationName}程序坞",
+    "phrase.2": "在${applicationName}中显示程序坞",
+    "phrase.3": "让${applicationName}程序坞显示出来"
+  },
+  "Toggle ${applicationName} dock": {
+    "phrase.1": "切换${applicationName}程序坞",
+    "phrase.2": "切换${applicationName}程序坞的显示状态"
+  }
+}

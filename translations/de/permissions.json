@@ -1,0 +1,14 @@
+{
+  "ExtraDock Backup": "ExtraDock-Backup",
+  "NSAccessibilityUsageDescription": "ExtraDock nutzt die Berechtigung „Bedienungshilfen“ für erweiterte Funktionen wie Fensterverwaltung, Mitteilungszähler und „Dock-Bereich freihalten“. Diese Funktionen sind optional und können in den Einstellungen aktiviert werden.",
+  "NSAppleEventsUsageDescription": "ExtraDock verwendet Apple Events nur, wenn du Funktionen aktivierst, die Finder, Kurzbefehle, Musik, Spotify, Kalender, Notizen, Mail oder eine andere unterstützte Medien-App steuern.",
+  "NSBluetoothAlwaysUsageDescription": "ExtraDock nutzt den Bluetooth-Zugriff, um genauere Batteriestände für verbundene Tastaturen, Mäuse, Kopfhörer und anderes Zubehör anzuzeigen.",
+  "NSCalendarsFullAccessUsageDescription": "Ereignisse aus den Kalendern, die du auswählst, in Kalender-Widgets anzeigen.",
+  "NSContactsUsageDescription": "Die Kontakte, die du auswählst, in Schnellkontakte-Widgets anzeigen und Anruf- und Nachrichtenaktionen für sie anbieten.",
+  "NSHumanReadableCopyright": "© 2026 Appit Studio. Alle Rechte vorbehalten.",
+  "NSLocationUsageDescription": "Das Wetter für deinen aktuellen Ort anzeigen, wenn du in einem Wetter-Widget den Standort aktivierst.",
+  "NSLocationWhenInUseUsageDescription": "Das Wetter für deinen aktuellen Ort anzeigen, wenn du in einem Wetter-Widget den Standort aktivierst.",
+  "NSMicrophoneUsageDescription": "ExtraDock nutzt den Mikrofonzugriff, wenn du die Anzeige des Eingangspegels oder die Aufnahme aktivierst.",
+  "NSPhotoLibraryUsageDescription": "ExtraDock nutzt den Zugriff auf Fotos, wenn du dein neuestes Foto anzeigen lässt.",
+  "NSRemindersFullAccessUsageDescription": "Nicht erledigte Erinnerungen aus den Listen, die du auswählst, in Erinnerungen-Widgets anzeigen."
+}

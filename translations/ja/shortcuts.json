@@ -1,0 +1,21 @@
+{
+  "Hide ${applicationName} dock": {
+    "phrase.1": "${applicationName}のDockを非表示",
+    "phrase.2": "${applicationName}でDockを非表示にする",
+    "phrase.3": "${applicationName}のDockを隠す"
+  },
+  "List ${applicationName} docks": {
+    "phrase.1": "${applicationName}のDockを一覧表示",
+    "phrase.2": "${applicationName}のDock一覧を表示",
+    "phrase.3": "${applicationName}にはどんなDockがある？"
+  },
+  "Show ${applicationName} dock": {
+    "phrase.1": "${applicationName}のDockを表示",
+    "phrase.2": "${applicationName}でDockを表示する",
+    "phrase.3": "${applicationName}のDockを見えるようにする"
+  },
+  "Toggle ${applicationName} dock": {
+    "phrase.1": "${applicationName}のDockの表示を切り替え",
+    "phrase.2": "${applicationName}のDockの表示/非表示を切り替える"
+  }
+}
